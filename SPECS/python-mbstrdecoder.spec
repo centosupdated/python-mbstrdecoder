@@ -1,8 +1,8 @@
 %global pypi_name mbstrdecoder
 
 Name:           python-%{pypi_name}
-Version:        1.1.2
-Release:        7%{?dist}
+Version:        1.1.3
+Release:        1%{?dist}
 Summary:        multi-byte character string decoder
 
 License:        MIT
@@ -11,7 +11,6 @@ Source0:        https://files.pythonhosted.org/packages/source/m/%{pypi_name}/%{
 BuildArch:      noarch
 
 BuildRequires:  python3-devel
-BuildRequires:  pyproject-rpm-macros
 BuildRequires:  python3-pytest
 
 %description
@@ -46,6 +45,12 @@ sed -i 's/chardet>=3.0.4,<.*/chardet>=3.0.4/g' requirements/requirements.txt
 %doc README.rst
 
 %changelog
+* Mon Jan 20 2025 Joel Capitao <jcapitao@redhat.com> - 1.1.3-1
+- Update to 1.1.3
+
+* Sat Jan 18 2025 Fedora Release Engineering <releng@fedoraproject.org> - 1.1.2-8
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_42_Mass_Rebuild
+
 * Fri Jul 19 2024 Fedora Release Engineering <releng@fedoraproject.org> - 1.1.2-7
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
 
